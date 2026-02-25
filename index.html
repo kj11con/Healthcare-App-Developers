@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthcare App Developer Career</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #ffffff);
+}
+
+header {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #023e8a;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background-color: #0077b6;
+}
+
+section {
+    display: none;
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+section.active {
+    display: block;
+}
+
+h2 {
+    color: #0077b6;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #023e8a;
+    color: white;
+    margin-top: 40px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+<body>
+
+<header>
+Healthcare App Developer Career
+</header>
+
+<nav>
+<button onclick="showTab('overview')">Overview</button>
+<button onclick="showTab('duties')">Duties</button>
+<button onclick="showTab('education')">Education</button>
+<button onclick="showTab('salary')">Salary</button>
+<button onclick="showTab('skills')">Skills</button>
+</nav>
+
+<section id="overview" class="active">
+<h2>Career Overview</h2>
+<div class="card">
+<p>A Healthcare App Developer designs and builds mobile or web applications that improve patient care, hospital systems, and medical data management. They combine technology and healthcare knowledge to create tools that support doctors, nurses, and patients.</p>
+</div>
+</section>
+
+<section id="duties">
+<h2>Main Duties</h2>
+<div class="card">
+<ul>
+<li>Design and develop healthcare mobile applications</li>
+<li>Ensure patient data security and privacy (HIPAA compliance)</li>
+<li>Work with healthcare professionals to improve usability</li>
+<li>Test and debug applications</li>
+<li>Maintain and update software systems</li>
+</ul>
+</div>
+</section>
+
+<section id="education">
+<h2>Education Requirements</h2>
+<div class="card">
+<p>Most Healthcare App Developers earn a bachelor's degree in Computer Science, Software Engineering, or a related technology field. Some professionals also complete healthcare informatics certifications.</p>
+</div>
+</section>
+
+<section id="salary">
+<h2>Salary & Job Outlook</h2>
+<div class="card">
+<p>Average salary ranges between $80,000 and $120,000 per year depending on experience and location. The demand for healthcare technology professionals is growing rapidly as digital health continues expanding.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Important Skills</h2>
+<div class="card">
+<ul>
+<li>Programming (Swift, JavaScript, Python)</li>
+<li>Problem-solving</li>
+<li>Understanding healthcare systems</li>
+<li>Cybersecurity knowledge</li>
+<li>Team collaboration</li>
+</ul>
+</div>
+</section>
+
+<footer>
+Created for Healthcare Career Project
+</footer>
+
+<script>
+function showTab(tabId) {
+    const sections = document.querySelectorAll("section");
+    sections.forEach(section => section.classList.remove("active"));
+    document.getElementById(tabId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
